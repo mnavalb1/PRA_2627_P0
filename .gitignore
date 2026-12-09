@@ -1,0 +1,22 @@
+# Objetos compilados
+*.o
+*.obj
+# Ejecutables
+*.exe
+*.out
+robotic_arm
+# Bibliotecas
+*.a
+*.so
+*.dll
+*.dylib
+# Directorios de compilación
+build/
+bin/
+obj/
+# Temporales (Vim)
+*.swp
+*.swo
+*~
+# macOS
+.DS_Store
